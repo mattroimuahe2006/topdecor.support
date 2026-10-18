@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Top Decor Support</title>
+<meta name="description" content="Help, contact and frequently asked questions for Top Decor, the menu bar decoration app for Mac.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="app-icon.png">
+<style>
+  :root {
+    --bg: #f6f7fb;
+    --surface: #ffffff;
+    --text: #16181d;
+    --muted: #5b6170;
+    --line: #e3e6ee;
+    --accent: #2f6fe8;
+    --accent-soft: #e8efff;
+    --kbd: #eef0f5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0f1115;
+      --surface: #181b21;
+      --text: #eceef3;
+      --muted: #9aa1b0;
+      --line: #2a2e37;
+      --accent: #6b9bff;
+      --accent-soft: #1d2740;
+      --kbd: #252a33;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0f1115;
+    --surface: #181b21;
+    --text: #eceef3;
+    --muted: #9aa1b0;
+    --line: #2a2e37;
+    --accent: #6b9bff;
+    --accent-soft: #1d2740;
+    --kbd: #252a33;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text",
+      "Helvetica Neue", Arial, sans-serif;
+  }
+  a { color: var(--accent); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+
+  header { padding: 56px 0 32px; text-align: center; }
+  header img {
+    width: 96px; height: 96px; border-radius: 22px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  }
+  h1 { font-size: 32px; line-height: 1.2; margin: 20px 0 8px; }
+  .lede { color: var(--muted); margin: 0 auto; max-width: 520px; }
+
+  nav {
+    display: flex; flex-wrap: wrap; justify-content: center; gap: 8px;
+    margin: 24px 0 0;
+  }
+  nav a {
+    text-decoration: none; font-size: 14px; padding: 6px 12px;
+    border-radius: 999px; background: var(--surface);
+    border: 1px solid var(--line); color: var(--text);
+  }
+  nav a:hover { border-color: var(--accent); }
+
+  section {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 16px; padding: 24px; margin: 0 0 20px;
+  }
+  h2 { font-size: 21px; margin: 0 0 12px; }
+  h3 { font-size: 16px; margin: 20px 0 6px; }
+  p { margin: 0 0 12px; }
+  ol, ul { margin: 0 0 12px; padding-left: 22px; }
+  li { margin: 4px 0; }
+  .muted { color: var(--muted); font-size: 14px; }
+
+  .contact {
+    display: flex; flex-wrap: wrap; align-items: center;
+    justify-content: space-between; gap: 16px;
+    background: var(--accent-soft); border-color: transparent;
+  }
+  .contact .email { font-size: 18px; font-weight: 600; word-break: break-all; }
+  .button {
+    display: inline-block; text-decoration: none; font-weight: 600;
+    background: var(--accent); color: #fff; padding: 10px 18px;
+    border-radius: 10px; white-space: nowrap;
+  }
+
+  .path {
+    font-size: 14px; background: var(--kbd); border-radius: 6px;
+    padding: 1px 6px; white-space: nowrap;
+  }
+
+  details { border-top: 1px solid var(--line); padding: 14px 0; }
+  details:first-of-type { border-top: 0; padding-top: 4px; }
+  details:last-of-type { padding-bottom: 0; }
+  summary {
+    cursor: pointer; font-weight: 600; list-style: none;
+    display: flex; justify-content: space-between; gap: 12px;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after {
+    content: "+"; color: var(--muted); font-weight: 400; font-size: 20px;
+    line-height: 1.2;
+  }
+  details[open] summary::after { content: "−"; }
+  details > div { margin-top: 8px; color: var(--text); }
+  details > div p:last-child, details > div ul:last-child { margin-bottom: 0; }
+
+  footer {
+    text-align: center; color: var(--muted); font-size: 14px;
+    padding: 12px 0 48px;
+  }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <img src="app-icon.png" alt="Top Decor app icon" width="96" height="96">
+    <h1>Top Decor Support</h1>
+    <p class="lede">
+      Help for Top Decor, the app that decorates your Mac's menu bar with
+      a clock, lights, themes and little pets.
+    </p>
+    <nav>
+      <a href="#contact">Contact</a>
+      <a href="#bugs">Report a problem</a>
+      <a href="#restore">Restore Purchases</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </header>
+
+  <section class="contact" id="contact">
+    <div>
+      <h2 style="margin-bottom:4px">Contact us</h2>
+      <div class="email">menubardecor@gmail.com</div>
+      <p class="muted" style="margin:4px 0 0">
+        Questions, feedback, ideas and bug reports are all welcome.
+        We usually reply within 1–2 business days.
+      </p>
+    </div>
+    <a class="button" href="mailto:menubardecor@gmail.com?subject=Top%20Decor%20Support">
+      Email Support
+    </a>
+  </section>
+
+  <section id="bugs">
+    <h2>Reporting a problem</h2>
+    <p>
+      If something doesn't look or work right, email
+      <a href="mailto:menubardecor@gmail.com?subject=Top%20Decor%20Bug%20Report">menubardecor@gmail.com</a>.
+      These details help us find and fix it quickly:
+    </p>
+    <ol>
+      <li>
+        <strong>What happened</strong>, and what you expected to happen.
+      </li>
+      <li>
+        <strong>Steps to reproduce it</strong>, for example which light,
+        theme or pet was on, and whether you were on the desktop or in
+        a full-screen app.
+      </li>
+      <li>
+        <strong>Your Mac model and macOS version</strong>
+        (<span class="path">Apple menu › About This Mac</span>).
+      </li>
+      <li>
+        <strong>The Top Decor version</strong>, shown in the App Store
+        or in Finder (select the app, then File › Get Info).
+      </li>
+      <li>
+        <strong>A screenshot or short screen recording</strong>, if you
+        can. Turn off
+        <span class="path">General › Hide from screenshots</span> first,
+        or the decorations won't appear in it.
+      </li>
+    </ol>
+    <p class="muted">
+      Please don't send passwords or payment details. We never need them.
+    </p>
+  </section>
+
+  <section id="restore">
+    <h2>Restore Purchases</h2>
+    <p>
+      Membership and items you bought one by one are tied to your Apple ID.
+      If you reinstall Top Decor, use another Mac, or your purchases don't
+      show as unlocked, restore them:
+    </p>
+    <ol>
+      <li>
+        Open Top Decor. If the Settings window isn't showing, open the app
+        again from your Applications folder or Launchpad.
+      </li>
+      <li>Go to the <strong>General</strong> tab.</li>
+      <li>
+        In <strong>Membership Access</strong>, click
+        <strong>See Membership</strong>.
+      </li>
+      <li>
+        At the bottom of the window, click
+        <strong>Restore Purchases</strong> and sign in with your Apple ID
+        if asked.
+      </li>
+    </ol>
+    <p>If nothing is restored:</p>
+    <ul>
+      <li>
+        Make sure you're signed in to the App Store with the
+        <strong>same Apple ID</strong> you bought with
+        (<span class="path">App Store › Account</span>).
+      </li>
+      <li>
+        Check that your subscription is still active in
+        <span class="path">System Settings › [your name] › Media &amp; Purchases › Subscriptions</span>.
+      </li>
+      <li>
+        Check your internet connection, quit Top Decor
+        (<span class="path">General › Quit Top Decor</span>), open it and
+        try again.
+      </li>
+      <li>
+        Still stuck? Email us with the item or plan you bought and,
+        if you have it, the order ID from Apple's receipt email.
+      </li>
+    </ul>
+  </section>
+
+  <section id="faq">
+    <h2>Frequently asked questions</h2>
+
+    <details>
+      <summary>Which Macs does Top Decor work on?</summary>
+      <div>
+        <p>
+          Top Decor needs a Mac with Apple silicon running macOS 14 Sonoma
+          or later. It's designed for MacBooks with a notch. On Macs
+          without a notch it still decorates the top of the screen, but
+          effects built around the notch (such as Notch Hole, Eclipse
+          and Lava) aren't available. It decorates the main display only.
+        </p>
+      </div>
+    </details>
+
+    <details>
+      <summary>How do I open the settings again?</summary>
+      <div>
+        <p>
+          Top Decor keeps running after you close its window, without a
+          Dock icon. To open the settings, launch Top Decor again from
+          your Applications folder, Launchpad or Spotlight.
+        </p>
+      </div>
+    </details>
+
+    <details>
+      <summary>The decorations disappear when I move the pointer to the top. Is that a bug?</summary>
+      <div>
+        <p>
+          No, that's on purpose. When the pointer reaches the menu bar,
+          Top Decor fades out so you can use your menus and status icons
+          as usual. It comes back when the pointer moves away.
+        </p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Why don't the decorations show in full-screen apps?</summary>
+      <div>
+        <p>
+          First check <strong>Visible in</strong> for the light, pet or
+          theme: it can be set to Always, Desktop Only or Full Screen Only.
+        </p>
+        <p>
+          If macOS keeps the menu bar visible in full screen, it covers
+          the decorations. Open
+          <span class="path">System Settings › Control Center</span> (or
+          <span class="path">Menu Bar</span>) and set
+          <strong>Automatically hide and show the menu bar</strong> to
+          <strong>Always</strong> or <strong>In Full Screen Only</strong>.
+          Top Decor shows a yellow note with a shortcut to this setting
+          when it's needed.
+        </p>
+      </div>
+    </details>
+
+    <details>
+      <summary>How do I make Top Decor start when I log in?</summary>
+      <div>
+        <p>
+          Turn on <span class="path">General › Open at login</span>.
+          It then starts quietly in the background, without opening the
+          Settings window.
+        </p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Why can't I see the decorations in my screenshots or screen recordings?</summary>
+      <div>
+        <p>
+          <span class="path">General › Hide from screenshots</span> keeps
+          the decorations out of screenshots, recordings and screen
+          sharing. Turn it off to capture them.
+        </p>
+      </div>
+    </details>
+
+    <details>
+      <summary>What does Membership include?</summary>
+      <div>
+        <p>
+          Membership unlocks every member pet, theme and light, including
+          new ones as they're added. Many items are free. You can also buy
+          single pets, themes or lights instead of a membership, and you
+          can try paid items for a short time before buying.
+        </p>
+        <p>
+          Membership is available monthly, yearly (with a 7-day free
+          trial) or as a one-time Lifetime purchase. Prices are shown in
+          your local currency in the app.
+        </p>
+      </div>
+    </details>
+
+    <details>
+      <summary>How do I cancel my subscription?</summary>
+      <div>
+        <p>
+          Subscriptions are managed by Apple. Open
+          <span class="path">App Store › Account › Subscriptions</span>
+          (or click <strong>Manage Subscription</strong> in Top Decor's
+          membership window), choose Top Decor and cancel. Cancel at least
+          24 hours before the period ends to avoid being charged for the
+          next one. You keep access until the end of the paid period.
+        </p>
+      </div>
+    </details>
+
+    <details>
+      <summary>How do I get a refund?</summary>
+      <div>
+        <p>
+          Refunds are handled by Apple, not by us. Request one at
+          <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>.
+        </p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Does Top Decor slow down my Mac or drain the battery?</summary>
+      <div>
+        <p>
+          Top Decor is built to run all day. Its animations are drawn by
+          macOS's Core Animation at a capped frame rate, and it uses
+          little memory with the Settings window closed. Animated lights
+          and themes cost a little more than still ones; to save the most
+          battery, choose a still theme or turn the light off.
+        </p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Which languages are supported?</summary>
+      <div>
+        <p>
+          English, Japanese, Korean, Simplified and Traditional Chinese,
+          German, French, Spanish, Brazilian Portuguese and Vietnamese.
+          Change it in <span class="path">General › App Language</span>.
+        </p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Does Top Decor collect my data?</summary>
+      <div>
+        <p>
+          No. Top Decor doesn't track you or collect any data. Your
+          settings stay on your Mac. See the
+          <a href="https://top-decor-privacy.vercel.app" target="_blank" rel="noopener">Privacy Policy</a>.
+        </p>
+      </div>
+    </details>
+
+    <details>
+      <summary>How do I reset everything?</summary>
+      <div>
+        <p>
+          Use <span class="path">General › Reset settings</span> to bring
+          back the default time, light, pet, theme, timer and startup
+          settings. Your purchases are not affected.
+        </p>
+      </div>
+    </details>
+  </section>
+
+  <footer>
+    <p>
+      Didn't find your answer?
+      <a href="mailto:menubardecor@gmail.com">menubardecor@gmail.com</a>
+    </p>
+    <p>
+      <a href="https://top-decor-privacy.vercel.app" target="_blank" rel="noopener">Privacy Policy</a>
+      ·
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of Use</a>
+    </p>
+    <p>© 2026 Top Decor</p>
+  </footer>
+
+</div>
+</body>
+</html>
