@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get Top Decor for Mac</title>
+<meta name="description" content="Top Decor: animated themes, pixel pets and glowing lights for your MacBook menu bar. Free on the Mac App Store.">
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="apple-touch-icon" href="../app-icon.png">
+<style>
+  :root {
+    --bg: #f6f7fb; --surface: #ffffff; --text: #16181d;
+    --muted: #5b6170; --line: #e3e6ee; --accent: #2f6fe8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1115; --surface: #181b21; --text: #eceef3;
+      --muted: #9aa1b0; --line: #2a2e37; --accent: #6b9bff;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: grid; place-items: center;
+    background: var(--bg); color: var(--text);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text",
+      "Helvetica Neue", Arial, sans-serif;
+  }
+  main {
+    max-width: 420px; margin: 24px 16px; padding: 40px 28px;
+    text-align: center; background: var(--surface);
+    border: 1px solid var(--line); border-radius: 20px;
+  }
+  img {
+    width: 112px; height: 112px; border-radius: 26px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  }
+  h1 { font-size: 28px; line-height: 1.2; margin: 20px 0 8px; }
+  p { color: var(--muted); margin: 0 0 24px; }
+  a.button {
+    display: inline-block; padding: 12px 24px; border-radius: 999px;
+    background: var(--accent); color: #fff; font-weight: 600;
+    text-decoration: none;
+  }
+  small { display: block; margin-top: 16px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <img src="../app-icon.png" alt="Top Decor app icon">
+  <h1>Top Decor</h1>
+  <p>Animated themes, pixel pets and glowing lights for your MacBook
+    menu bar. Free on the Mac App Store.</p>
+  <a class="button" id="get" href="https://apps.apple.com/app/id6823234001?mt=12">Get it on the Mac App Store</a>
+  <small>Opening the App Store…</small>
+</main>
+<script>
+  // Ads link here (Meta rejects App Store URLs in traffic campaigns);
+  // pass the campaign token through to App Store Connect analytics.
+  (function () {
+    var params = new URLSearchParams(location.search);
+    var url = new URL("https://apps.apple.com/app/id6823234001");
+    ["pt", "ct"].forEach(function (key) {
+      var value = params.get(key);
+      if (value && /^[A-Za-z0-9_.-]{1,40}$/.test(value)) {
+        url.searchParams.set(key, value);
+      }
+    });
+    url.searchParams.set("mt", "12");
+    document.getElementById("get").href = url.toString();
+    setTimeout(function () { location.replace(url.toString()); }, 600);
+  })();
+</script>
+</body>
+</html>
